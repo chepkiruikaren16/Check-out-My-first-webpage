@@ -1,0 +1,39 @@
+h1 {
+    color: red;
+}
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 20px;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: darkred;
+}
